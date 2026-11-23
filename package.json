@@ -13,8 +13,13 @@
     "build": "npm run cleanup && npm run fetch",
     "postbuild": "git diff --diff-filter=AM --quiet data; nochanges=$?; if [ $nochanges -eq 0 ]; then git checkout data && echo '✨ No Changes ✨'; else npm run datamall && npm run patch && npm run generate && npm run changes && npm run last-updated; fi;"
   },
-  "author": "Lim Chee Aun <cheeaun@gmail.com>",
-  "license": "ISC",
+  "author": "Lim Chee Aun <cheeaun@gmail.com> (https://cheeaun.com/)",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/cheeaun/sgbusdata.git"
+  },
+  "homepage": "https://data.busrouter.sg/",
   "dependencies": {
     "@mapbox/polyline": "~1.1.1",
     "@tmcw/togeojson": "~4.4.0",

@@ -57,3 +57,27 @@ Delete files in `data/v1/raw/services/*`, `data/v1/patch/*.cm.json` and `data/v1
 ### `npm run build`
 
 Run all `npm` commands above.
+
+## Attribution
+
+The code in this repository is [MIT licensed](LICENSE). The data in `data/` is
+**not** covered by that license — copyright remains with the providers below.
+
+- **Bus stops, services, route geometry, first/last bus timings** — from
+  [LTA](https://www.lta.gov.sg/) bus service map files and
+  [LTA DataMall](https://datamall.lta.gov.sg/) (`BusStops`, `BusRoutes`).
+  © Land Transport Authority of Singapore.
+  [LTA DataMall Terms of Use](https://datamall.lta.gov.sg/content/datamall/en/term-of-use.html) apply.
+- **Patched route geometry** (`data/v1/patch/*.om.json`) — from
+  [OneMap](https://www.onemap.gov.sg/), Singapore Land Authority (SLA).
+  © Singapore Land Authority.
+  [OneMap Terms of Use](https://www.onemap.gov.sg/legal/termsofuse.html) apply.
+- **Patched route geometry** (`data/v1/patch/*.cm.json`) — from
+  [Citymapper](https://citymapper.com/). © Citymapper. Citymapper's own terms
+  apply.
+- **Bus stop name casing** — from [SimplyGo](https://www.simplygo.com.sg/),
+  TransitLink. © SimplyGo / TransitLink. Used only to double-check names.
+
+Please credit the sources when reusing the data, e.g.:
+
+> Bus data © LTA, via LTA DataMall. Route geometry patches © SLA / OneMap.
