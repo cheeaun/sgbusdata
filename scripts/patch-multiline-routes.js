@@ -1,5 +1,6 @@
 const path = require('path');
-const { fetch, readFile, writeFile } = require('../utils');
+const { readFile, writeFile } = require('../utils');
+const fetchOneMap = require('../utils/fetchOnemap');
 
 const services = readFile('./data/v1/raw/bus-services.json');
 
@@ -113,15 +114,19 @@ writeFile(
   ];
   for (let i = 0; i < multilineServices.length; i++) {
     const number = multilineServices[i];
-    // NEW API: https://www.onemap.gov.sg/omapi/om/api/private/busexp/getBusRoutes?busNo=140
-    const directions = await fetch(
-      `https://www.onemap.gov.sg/omapi/om/api/private/busexp/getBusRoutes?busNo=${number}`,
-      { json: true, headers: { Referer: 'https://www.onemap.gov.sg/bus' } },
-    );
-    if (directions.BUS_DIRECTION_ONE) {
-      writeFile(`data/v1/patch/${number}.om.json`, directions);
-    } else {
-      console.warn(`Bus service ${number} is missing`);
+    try {
+      // NEW API: https://www.onemap.gov.sg/omapi/om/api/private/busexp/getBusRoutes?busNo=140
+      const directions = await fetchOneMap(
+        `https://www.onemap.gov.sg/omapi/om/api/private/busexp/getBusRoutes?busNo=${number}`,
+        { json: true },
+      );
+      if (directions.BUS_DIRECTION_ONE) {
+        writeFile(`data/v1/patch/${number}.om.json`, directions);
+      } else {
+        console.warn(`Bus service ${number} is missing`);
+      }
+    } catch (e) {
+      console.warn(`Failed to fetch OneMap routes for ${number}: ${e.message}`);
     }
   }
 })();

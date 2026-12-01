@@ -1,5 +1,6 @@
 const sortKeys = require('sort-keys');
 const { fetch, readFile, writeFile } = require('../utils');
+const fetchOneMap = require('../utils/fetchOnemap');
 
 const cutOffRoutes = readFile(
   './data/v1/patch/bus-services-routes.cut-off.json',
@@ -11,9 +12,9 @@ const serviceNumbers = [
 (async () => {
   for (const number of serviceNumbers) {
     try {
-      const directions = await fetch(
+      const directions = await fetchOneMap(
         `https://www.onemap.gov.sg/omapi/om/api/private/busexp/getBusRoutes?busNo=${number}`,
-        { json: true, headers: { Referer: 'https://www.onemap.gov.sg/bus' } },
+        { json: true },
       );
       if (directions.BUS_DIRECTION_ONE || directions.BUS_DIRECTION_TWO) {
         writeFile(`data/v1/patch/${number}.om.json`, directions);

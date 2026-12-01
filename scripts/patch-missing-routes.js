@@ -1,5 +1,6 @@
 const sortKeys = require('sort-keys');
 const { fetch, readFile, writeFile } = require('../utils');
+const fetchOneMap = require('../utils/fetchOnemap');
 
 const services = readFile('./data/v1/raw/bus-services.json');
 const { failedXMLs, failedKMLs } = readFile(
@@ -40,9 +41,9 @@ const missingServices = failedKMLs.map((d) => {
     const [number, _pat, data] = missingService;
     try {
       // NEW API: https://www.onemap.gov.sg/omapi/om/api/private/busexp/getBusRoutes?busNo=140
-      const directions = await fetch(
+      const directions = await fetchOneMap(
         `https://www.onemap.gov.sg/omapi/om/api/private/busexp/getBusRoutes?busNo=${number}`,
-        { json: true, headers: { Referer: 'https://www.onemap.gov.sg/bus' } },
+        { json: true },
       );
       if (directions.BUS_DIRECTION_ONE) {
         const firstBusStop = directions.BUS_DIRECTION_ONE[0].START_BUS_STOP_NUM;
