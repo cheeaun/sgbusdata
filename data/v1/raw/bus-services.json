@@ -3836,6 +3836,16 @@
 		]
 	},
 	{
+		"number": "35A",
+		"type": "TRUNK",
+		"kmlFile": [
+			"35A-1.kml"
+		],
+		"routeFile": [
+			"35A.xml"
+		]
+	},
+	{
 		"number": "35M",
 		"type": "TRUNK",
 		"kmlFile": [

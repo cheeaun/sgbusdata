@@ -3665,6 +3665,12 @@
 		"Pan Tech Ind Cplx",
 		"Pandan Loop"
 	],
+	"21009": [
+		103.61844,
+		1.26277,
+		"PSA Tuas Port Trspt Hub",
+		"Tuas South Ave 5"
+	],
 	"21011": [
 		103.72867,
 		1.32534,
@@ -6519,25 +6525,25 @@
 		103.63771,
 		1.31836,
 		"Aft Tuas Cres",
-		"Tuas Sth Ave 5"
+		"Tuas South Ave 5"
 	],
 	"25569": [
 		103.63725,
 		1.31819,
 		"Bef Tuas Cres",
-		"Tuas Sth Ave 5"
+		"Tuas South Ave 5"
 	],
 	"25571": [
 		103.63524,
 		1.31544,
 		"Opp West Star",
-		"Tuas Sth Ave 5"
+		"Tuas South Ave 5"
 	],
 	"25579": [
 		103.63495,
 		1.31554,
 		"West Star",
-		"Tuas Sth Ave 5"
+		"Tuas South Ave 5"
 	],
 	"25589": [
 		103.64843,
@@ -6639,25 +6645,25 @@
 		103.62765,
 		1.29559,
 		"GlaxoSmithKline",
-		"Tuas Sth Ave 5"
+		"Tuas South Ave 5"
 	],
 	"25709": [
 		103.62728,
 		1.29567,
 		"Edgen Murray",
-		"Tuas Sth Ave 5"
+		"Tuas South Ave 5"
 	],
 	"25711": [
 		103.62507,
 		1.28863,
 		"Opp The Index",
-		"Tuas Sth Ave 5"
+		"Tuas South Ave 5"
 	],
 	"25719": [
 		103.62489,
 		1.28901,
 		"The Index",
-		"Tuas Sth Ave 5"
+		"Tuas South Ave 5"
 	],
 	"25721": [
 		103.62829,
@@ -6681,7 +6687,7 @@
 		103.62166,
 		1.27806,
 		"Bef Tuas Sth Ave 14",
-		"Tuas Sth Ave 5"
+		"Tuas South Ave 5"
 	],
 	"25761": [
 		103.62422,
@@ -6975,19 +6981,19 @@
 		103.62983,
 		1.30246,
 		"Aft Tuas Sth Ave 6",
-		"Tuas Sth Ave 5"
+		"Tuas South Ave 5"
 	],
 	"26321": [
 		103.63088,
 		1.30526,
 		"Bef Tuas Sth St 2",
-		"Tuas Sth Ave 5"
+		"Tuas South Ave 5"
 	],
 	"26331": [
 		103.63213,
 		1.3087,
 		"Aft Tuas Sth St 2",
-		"Tuas Sth Ave 5"
+		"Tuas South Ave 5"
 	],
 	"26349": [
 		103.63096,
@@ -7059,7 +7065,7 @@
 		103.62877,
 		1.29946,
 		"Aft Tuas Sth Ave 8",
-		"Tuas Sth Ave 5"
+		"Tuas South Ave 5"
 	],
 	"27011": [
 		103.68611,
@@ -7938,8 +7944,8 @@
 		"Jurong West Ave 1"
 	],
 	"28409": [
-		103.71794,
-		1.35081,
+		103.71776,
+		1.35074,
 		"Blk 454",
 		"Jurong West Ave 1"
 	],
@@ -8916,8 +8922,8 @@
 		"Bt Timah Rd"
 	],
 	"40079": [
-		103.82991,
-		1.31972,
+		103.83007,
+		1.31966,
 		"Bef Swiss Cottage Est",
 		"Dunearn Rd"
 	],
@@ -11784,8 +11790,8 @@
 		"Choa Chu Kang Gr"
 	],
 	"44909": [
-		103.76226,
-		1.37999,
+		103.7624,
+		1.38007,
 		"Blk 184",
 		"Bt Panjang Rd"
 	],
@@ -12948,8 +12954,8 @@
 		"Woodlands Ctr Rd"
 	],
 	"46509": [
-		103.77105,
-		1.43885,
+		103.77087,
+		1.43819,
 		"Marsiling Pk",
 		"Woodlands Ctr Rd"
 	],
@@ -15258,8 +15264,8 @@
 		"Lor 1 Toa Payoh"
 	],
 	"52449": [
-		103.85,
-		1.34045,
+		103.84977,
+		1.34049,
 		"Bef Blk 105",
 		"Lor 1 Toa Payoh"
 	],
@@ -15463,7 +15469,7 @@
 	],
 	"53091": [
 		103.82792,
-		1.36482,
+		1.36472,
 		"Bef Ang Mo Kio Ave 1",
 		"Upp Thomson Rd"
 	],
@@ -19146,8 +19152,8 @@
 		"Upp Paya Lebar Rd"
 	],
 	"62019": [
-		103.88405,
-		1.34216,
+		103.88378,
+		1.34237,
 		"Aft Rochdale Rd",
 		"Upp Paya Lebar Rd"
 	],
@@ -19206,8 +19212,8 @@
 		"Bartley Rd"
 	],
 	"62069": [
-		103.88165,
-		1.3419,
+		103.88157,
+		1.34207,
 		"Bef Upp Paya Lebar Rd",
 		"Bartley Rd"
 	],
@@ -19224,8 +19230,8 @@
 		"Bartley Rd"
 	],
 	"62081": [
-		103.87774,
-		1.34384,
+		103.8779,
+		1.34377,
 		"Opp Bartley Chr Ch",
 		"Bartley Rd"
 	],
@@ -22560,8 +22566,8 @@
 		"Sengkang West Way"
 	],
 	"67569": [
-		103.877,
-		1.39505,
+		103.87772,
+		1.39528,
 		"Bet Blks 430D/433A",
 		"Sengkang West Way"
 	],
@@ -23124,8 +23130,8 @@
 		"Upp Aljunied Rd"
 	],
 	"70069": [
-		103.87361,
-		1.33778,
+		103.87376,
+		1.33775,
 		"Aft Bidadari Pk Dr",
 		"Upp Aljunied Rd"
 	],
@@ -25092,8 +25098,8 @@
 		"Tampines St 42"
 	],
 	"76481": [
-		103.94592,
-		1.34483,
+		103.94584,
+		1.34475,
 		"Blk 136",
 		"Tampines Lane"
 	],
@@ -29004,7 +29010,7 @@
 		"Xilin Ave"
 	],
 	"96239": [
-		103.96194,
+		103.96195,
 		1.33007,
 		"CEVA Freight",
 		"Xilin Ave"
@@ -29016,8 +29022,8 @@
 		"Xilin Ave"
 	],
 	"96249": [
-		103.96683,
-		1.32796,
+		103.96631,
+		1.32832,
 		"Builders Ctr",
 		"Xilin Ave"
 	],
@@ -29046,8 +29052,8 @@
 		"Simei St 3"
 	],
 	"96271": [
-		103.96366,
-		1.32914,
+		103.9635,
+		1.3292,
 		"Opp Global Logistics Ctr",
 		"Xilin Ave"
 	],
