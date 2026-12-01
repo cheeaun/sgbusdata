@@ -14243,6 +14243,25 @@
 		},
 		{
 			"type": "Feature",
+			"id": "21009",
+			"properties": {
+				"number": "21009",
+				"name": "PSA Tuas Port Trspt Hub",
+				"road": "Tuas South Ave 5",
+				"services": [
+					"248M"
+				]
+			},
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					103.618436,
+					1.262769667
+				]
+			}
+		},
+		{
+			"type": "Feature",
 			"id": "21011",
 			"properties": {
 				"number": "21011",
@@ -23936,7 +23955,7 @@
 			"properties": {
 				"number": "25561",
 				"name": "Aft Tuas Cres",
-				"road": "Tuas Sth Ave 5",
+				"road": "Tuas South Ave 5",
 				"services": [
 					"247"
 				]
@@ -23955,7 +23974,7 @@
 			"properties": {
 				"number": "25569",
 				"name": "Bef Tuas Cres",
-				"road": "Tuas Sth Ave 5",
+				"road": "Tuas South Ave 5",
 				"services": [
 					"247"
 				]
@@ -23974,7 +23993,7 @@
 			"properties": {
 				"number": "25571",
 				"name": "Opp West Star",
-				"road": "Tuas Sth Ave 5",
+				"road": "Tuas South Ave 5",
 				"services": [
 					"247"
 				]
@@ -23993,7 +24012,7 @@
 			"properties": {
 				"number": "25579",
 				"name": "West Star",
-				"road": "Tuas Sth Ave 5",
+				"road": "Tuas South Ave 5",
 				"services": [
 					"247"
 				]
@@ -24322,7 +24341,7 @@
 			"properties": {
 				"number": "25701",
 				"name": "GlaxoSmithKline",
-				"road": "Tuas Sth Ave 5",
+				"road": "Tuas South Ave 5",
 				"services": [
 					"248",
 					"248M"
@@ -24342,7 +24361,7 @@
 			"properties": {
 				"number": "25709",
 				"name": "Edgen Murray",
-				"road": "Tuas Sth Ave 5",
+				"road": "Tuas South Ave 5",
 				"services": [
 					"248",
 					"248M"
@@ -24362,7 +24381,7 @@
 			"properties": {
 				"number": "25711",
 				"name": "Opp The Index",
-				"road": "Tuas Sth Ave 5",
+				"road": "Tuas South Ave 5",
 				"services": [
 					"248",
 					"248M"
@@ -24382,7 +24401,7 @@
 			"properties": {
 				"number": "25719",
 				"name": "The Index",
-				"road": "Tuas Sth Ave 5",
+				"road": "Tuas South Ave 5",
 				"services": [
 					"248",
 					"248M"
@@ -24462,7 +24481,7 @@
 			"properties": {
 				"number": "25751",
 				"name": "Bef Tuas Sth Ave 14",
-				"road": "Tuas Sth Ave 5",
+				"road": "Tuas South Ave 5",
 				"services": [
 					"248",
 					"248M"
@@ -25428,7 +25447,7 @@
 			"properties": {
 				"number": "26311",
 				"name": "Aft Tuas Sth Ave 6",
-				"road": "Tuas Sth Ave 5",
+				"road": "Tuas South Ave 5",
 				"services": [
 					"182",
 					"182M"
@@ -25448,7 +25467,7 @@
 			"properties": {
 				"number": "26321",
 				"name": "Bef Tuas Sth St 2",
-				"road": "Tuas Sth Ave 5",
+				"road": "Tuas South Ave 5",
 				"services": [
 					"182",
 					"182M"
@@ -25468,7 +25487,7 @@
 			"properties": {
 				"number": "26331",
 				"name": "Aft Tuas Sth St 2",
-				"road": "Tuas Sth Ave 5",
+				"road": "Tuas South Ave 5",
 				"services": [
 					"182",
 					"182M"
@@ -25710,7 +25729,7 @@
 			"properties": {
 				"number": "26461",
 				"name": "Aft Tuas Sth Ave 8",
-				"road": "Tuas Sth Ave 5",
+				"road": "Tuas South Ave 5",
 				"services": [
 					"182",
 					"182M"
@@ -29034,8 +29053,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.71793769087185,
-					1.35081149361542
+					103.717761,
+					1.35074
 				]
 			}
 		},
@@ -32604,8 +32623,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.8299145659947,
-					1.3197216415795
+					103.830071,
+					1.319664
 				]
 			}
 		},
@@ -43894,8 +43913,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.76225836886368,
-					1.37998945869065
+					103.762398,
+					1.3800657
 				]
 			}
 		},
@@ -48151,8 +48170,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.771051,
-					1.438854
+					103.7708722,
+					1.438190183
 				]
 			}
 		},
@@ -56542,8 +56561,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.85000305578686,
-					1.34044945876465
+					103.8497682,
+					1.3404926
 				]
 			}
 		},
@@ -57391,8 +57410,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.8279237884758,
-					1.36482025993725
+					103.827919,
+					1.3647211
 				]
 			}
 		},
@@ -71783,8 +71802,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.88405276089232,
-					1.34215709944082
+					103.8837825,
+					1.3423745
 				]
 			}
 		},
@@ -72065,8 +72084,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.881654,
-					1.341899
+					103.881565,
+					1.3420675
 				]
 			}
 		},
@@ -72135,8 +72154,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.87773872280378,
-					1.34384211984571
+					103.8778975,
+					1.3437705
 				]
 			}
 		},
@@ -85343,8 +85362,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.87700000087196,
-					1.39504999232889
+					103.87772,
+					1.3952835
 				]
 			}
 		},
@@ -87379,8 +87398,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.8736111,
-					1.337778056
+					103.873757,
+					1.3377465
 				]
 			}
 		},
@@ -95094,8 +95113,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.945919,
-					1.3448265
+					103.945837,
+					1.3447498
 				]
 			}
 		},
@@ -102200,6 +102219,7 @@
 					"33",
 					"33B",
 					"35",
+					"35A",
 					"35M",
 					"38",
 					"40",
@@ -102378,6 +102398,7 @@
 					"28",
 					"31",
 					"35",
+					"35A",
 					"35M",
 					"67",
 					"9",
@@ -102442,6 +102463,7 @@
 					"28",
 					"31",
 					"35",
+					"35A",
 					"35M",
 					"67",
 					"9",
@@ -102502,6 +102524,7 @@
 					"25",
 					"31",
 					"35",
+					"35A",
 					"35M",
 					"45",
 					"9",
@@ -102560,6 +102583,7 @@
 					"25",
 					"31",
 					"35",
+					"35A",
 					"35M",
 					"45",
 					"46",
@@ -105516,6 +105540,7 @@
 					"24",
 					"31",
 					"35",
+					"35A",
 					"35M",
 					"38",
 					"45",
@@ -110502,6 +110527,7 @@
 				"road": "Tanah Merah Ferry Rd",
 				"services": [
 					"35",
+					"35A",
 					"35M"
 				]
 			},
@@ -110545,6 +110571,7 @@
 				"services": [
 					"118",
 					"35",
+					"35A",
 					"35M",
 					"47"
 				]
@@ -110586,14 +110613,15 @@
 				"road": "Xilin Ave",
 				"services": [
 					"35",
+					"35A",
 					"35M"
 				]
 			},
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.96193922509366,
-					1.33007025409204
+					103.961953,
+					1.330074
 				]
 			}
 		},
@@ -110626,14 +110654,15 @@
 				"road": "Xilin Ave",
 				"services": [
 					"35",
+					"35A",
 					"35M"
 				]
 			},
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.966828,
-					1.32796
+					103.96631,
+					1.32832448
 				]
 			}
 		},
@@ -110739,8 +110768,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.96366258799002,
-					1.32913596796858
+					103.963504,
+					1.329199
 				]
 			}
 		},
@@ -117623,7 +117652,7 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.841852,
+					103.8418521,
 					1.27404115
 				]
 			}

@@ -6782,7 +6782,7 @@
 		"details": "Aft Tanjong Pagar Rd",
 		"coordinates": {
 			"lat": 1.27404115,
-			"long": 103.841852
+			"long": 103.8418521
 		}
 	},
 	{
@@ -13083,6 +13083,15 @@
 		"coordinates": {
 			"lat": 1.31186472196722,
 			"long": 103.75047333297755
+		}
+	},
+	{
+		"name": "21009",
+		"wab": "true",
+		"details": "PSA Tuas Port Trspt Hub",
+		"coordinates": {
+			"lat": 1.262769667,
+			"long": 103.618436
 		}
 	},
 	{
@@ -19498,8 +19507,8 @@
 		"wab": "true",
 		"details": "Blk 454",
 		"coordinates": {
-			"lat": 1.35081149361542,
-			"long": 103.71793769087185
+			"lat": 1.35074,
+			"long": 103.717761
 		}
 	},
 	{
@@ -20965,8 +20974,8 @@
 		"wab": "true",
 		"details": "Bef Swiss Cottage Est",
 		"coordinates": {
-			"lat": 1.3197216415795,
-			"long": 103.8299145659947
+			"lat": 1.319664,
+			"long": 103.830071
 		}
 	},
 	{
@@ -24985,7 +24994,7 @@
 	},
 	{
 		"name": "44669",
-		"wab": "false",
+		"wab": "true",
 		"details": "Opp Blk 532",
 		"coordinates": {
 			"lat": 1.384273,
@@ -25267,8 +25276,8 @@
 		"wab": "true",
 		"details": "Blk 184",
 		"coordinates": {
-			"lat": 1.37998945869065,
-			"long": 103.76225836886368
+			"lat": 1.3800657,
+			"long": 103.762398
 		}
 	},
 	{
@@ -27013,8 +27022,8 @@
 		"wab": "true",
 		"details": "Marsiling Pk",
 		"coordinates": {
-			"lat": 1.438854,
-			"long": 103.771051
+			"lat": 1.438190183,
+			"long": 103.7708722
 		}
 	},
 	{
@@ -30478,8 +30487,8 @@
 		"wab": "true",
 		"details": "Bef Blk 105",
 		"coordinates": {
-			"lat": 1.34044945876465,
-			"long": 103.85000305578686
+			"lat": 1.3404926,
+			"long": 103.8497682
 		}
 	},
 	{
@@ -30784,8 +30793,8 @@
 		"wab": "true",
 		"details": "Bef Ang Mo Kio Ave 1",
 		"coordinates": {
-			"lat": 1.36482025993725,
-			"long": 103.8279237884758
+			"lat": 1.3647211,
+			"long": 103.827919
 		}
 	},
 	{
@@ -36310,8 +36319,8 @@
 		"wab": "true",
 		"details": "Aft Rochdale Rd",
 		"coordinates": {
-			"lat": 1.34215709944082,
-			"long": 103.88405276089232
+			"lat": 1.3423745,
+			"long": 103.8837825
 		}
 	},
 	{
@@ -36400,8 +36409,8 @@
 		"wab": "true",
 		"details": "Bef Upp Paya Lebar Rd",
 		"coordinates": {
-			"lat": 1.341899,
-			"long": 103.881654
+			"lat": 1.3420675,
+			"long": 103.881565
 		}
 	},
 	{
@@ -36427,8 +36436,8 @@
 		"wab": "true",
 		"details": "Opp Bartley Chr Ch",
 		"coordinates": {
-			"lat": 1.34384211984571,
-			"long": 103.87773872280378
+			"lat": 1.3437705,
+			"long": 103.8778975
 		}
 	},
 	{
@@ -41431,8 +41440,8 @@
 		"wab": "true",
 		"details": "Bet Blks 430D/433A",
 		"coordinates": {
-			"lat": 1.39504999232889,
-			"long": 103.87700000087196
+			"lat": 1.3952835,
+			"long": 103.87772
 		}
 	},
 	{
@@ -42277,8 +42286,8 @@
 		"wab": "true",
 		"details": "Aft Bidadari Pk Dr",
 		"coordinates": {
-			"lat": 1.337778056,
-			"long": 103.8736111
+			"lat": 1.3377465,
+			"long": 103.873757
 		}
 	},
 	{
@@ -45229,8 +45238,8 @@
 		"wab": "true",
 		"details": "Blk 136",
 		"coordinates": {
-			"lat": 1.3448265,
-			"long": 103.945919
+			"lat": 1.3447498,
+			"long": 103.945837
 		}
 	},
 	{
@@ -51097,8 +51106,8 @@
 		"wab": "true",
 		"details": "CEVA Freight",
 		"coordinates": {
-			"lat": 1.33007025409204,
-			"long": 103.96193922509366
+			"lat": 1.330074,
+			"long": 103.961953
 		}
 	},
 	{
@@ -51115,8 +51124,8 @@
 		"wab": "true",
 		"details": "Builders Ctr",
 		"coordinates": {
-			"lat": 1.32796,
-			"long": 103.966828
+			"lat": 1.32832448,
+			"long": 103.96631
 		}
 	},
 	{
@@ -51160,8 +51169,8 @@
 		"wab": "true",
 		"details": "Opp Global Logistics Ctr",
 		"coordinates": {
-			"lat": 1.32913596796858,
-			"long": 103.96366258799002
+			"lat": 1.329199,
+			"long": 103.963504
 		}
 	},
 	{

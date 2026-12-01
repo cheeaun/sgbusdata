@@ -998,7 +998,7 @@
 		"RoadName": "Hoe Chiang Rd",
 		"Description": "Aft Tanjong Pagar Rd",
 		"Latitude": 1.27404115,
-		"Longitude": 103.841852
+		"Longitude": 103.8418521
 	},
 	{
 		"BusStopCode": "05519",
@@ -5901,6 +5901,13 @@
 		"Longitude": 103.75047333297755
 	},
 	{
+		"BusStopCode": "21009",
+		"RoadName": "Tuas South Ave 5",
+		"Description": "PSA Tuas Port Trspt Hub",
+		"Latitude": 1.262769667,
+		"Longitude": 103.618436
+	},
+	{
 		"BusStopCode": "21011",
 		"RoadName": "Jln Ahmad Ibrahim",
 		"Description": "Aft Jurong Lake",
@@ -9227,28 +9234,28 @@
 	},
 	{
 		"BusStopCode": "25561",
-		"RoadName": "Tuas Sth Ave 5",
+		"RoadName": "Tuas South Ave 5",
 		"Description": "Aft Tuas Cres",
 		"Latitude": 1.31836,
 		"Longitude": 103.637711
 	},
 	{
 		"BusStopCode": "25569",
-		"RoadName": "Tuas Sth Ave 5",
+		"RoadName": "Tuas South Ave 5",
 		"Description": "Bef Tuas Cres",
 		"Latitude": 1.318191,
 		"Longitude": 103.637247
 	},
 	{
 		"BusStopCode": "25571",
-		"RoadName": "Tuas Sth Ave 5",
+		"RoadName": "Tuas South Ave 5",
 		"Description": "Opp West Star",
 		"Latitude": 1.315444,
 		"Longitude": 103.635242
 	},
 	{
 		"BusStopCode": "25579",
-		"RoadName": "Tuas Sth Ave 5",
+		"RoadName": "Tuas South Ave 5",
 		"Description": "West Star",
 		"Latitude": 1.315542,
 		"Longitude": 103.634947
@@ -9367,28 +9374,28 @@
 	},
 	{
 		"BusStopCode": "25701",
-		"RoadName": "Tuas Sth Ave 5",
+		"RoadName": "Tuas South Ave 5",
 		"Description": "GlaxoSmithKline",
 		"Latitude": 1.295593,
 		"Longitude": 103.627651
 	},
 	{
 		"BusStopCode": "25709",
-		"RoadName": "Tuas Sth Ave 5",
+		"RoadName": "Tuas South Ave 5",
 		"Description": "Edgen Murray",
 		"Latitude": 1.295671,
 		"Longitude": 103.627284
 	},
 	{
 		"BusStopCode": "25711",
-		"RoadName": "Tuas Sth Ave 5",
+		"RoadName": "Tuas South Ave 5",
 		"Description": "Opp The Index",
 		"Latitude": 1.288627,
 		"Longitude": 103.625073
 	},
 	{
 		"BusStopCode": "25719",
-		"RoadName": "Tuas Sth Ave 5",
+		"RoadName": "Tuas South Ave 5",
 		"Description": "The Index",
 		"Latitude": 1.289014,
 		"Longitude": 103.624893
@@ -9416,7 +9423,7 @@
 	},
 	{
 		"BusStopCode": "25751",
-		"RoadName": "Tuas Sth Ave 5",
+		"RoadName": "Tuas South Ave 5",
 		"Description": "Bef Tuas Sth Ave 14",
 		"Latitude": 1.278059,
 		"Longitude": 103.621663
@@ -9759,21 +9766,21 @@
 	},
 	{
 		"BusStopCode": "26311",
-		"RoadName": "Tuas Sth Ave 5",
+		"RoadName": "Tuas South Ave 5",
 		"Description": "Aft Tuas Sth Ave 6",
 		"Latitude": 1.302461,
 		"Longitude": 103.6298305
 	},
 	{
 		"BusStopCode": "26321",
-		"RoadName": "Tuas Sth Ave 5",
+		"RoadName": "Tuas South Ave 5",
 		"Description": "Bef Tuas Sth St 2",
 		"Latitude": 1.3052555,
 		"Longitude": 103.6308775
 	},
 	{
 		"BusStopCode": "26331",
-		"RoadName": "Tuas Sth Ave 5",
+		"RoadName": "Tuas South Ave 5",
 		"Description": "Aft Tuas Sth St 2",
 		"Latitude": 1.30869957612651,
 		"Longitude": 103.63213426017337
@@ -9857,7 +9864,7 @@
 	},
 	{
 		"BusStopCode": "26461",
-		"RoadName": "Tuas Sth Ave 5",
+		"RoadName": "Tuas South Ave 5",
 		"Description": "Aft Tuas Sth Ave 8",
 		"Latitude": 1.29946472196917,
 		"Longitude": 103.62876777798095
@@ -10888,8 +10895,8 @@
 		"BusStopCode": "28409",
 		"RoadName": "Jurong West Ave 1",
 		"Description": "Blk 454",
-		"Latitude": 1.35081149361542,
-		"Longitude": 103.71793769087185
+		"Latitude": 1.35074,
+		"Longitude": 103.717761
 	},
 	{
 		"BusStopCode": "28411",
@@ -12029,8 +12036,8 @@
 		"BusStopCode": "40079",
 		"RoadName": "Dunearn Rd",
 		"Description": "Bef Swiss Cottage Est",
-		"Latitude": 1.3197216415795,
-		"Longitude": 103.8299145659947
+		"Latitude": 1.319664,
+		"Longitude": 103.830071
 	},
 	{
 		"BusStopCode": "40081",
@@ -15375,8 +15382,8 @@
 		"BusStopCode": "44909",
 		"RoadName": "Bt Panjang Rd",
 		"Description": "Blk 184",
-		"Latitude": 1.37998945869065,
-		"Longitude": 103.76225836886368
+		"Latitude": 1.3800657,
+		"Longitude": 103.762398
 	},
 	{
 		"BusStopCode": "44911",
@@ -16733,8 +16740,8 @@
 		"BusStopCode": "46509",
 		"RoadName": "Woodlands Ctr Rd",
 		"Description": "Marsiling Pk",
-		"Latitude": 1.438854,
-		"Longitude": 103.771051
+		"Latitude": 1.438190183,
+		"Longitude": 103.7708722
 	},
 	{
 		"BusStopCode": "46511",
@@ -19428,8 +19435,8 @@
 		"BusStopCode": "52449",
 		"RoadName": "Lor 1 Toa Payoh",
 		"Description": "Bef Blk 105",
-		"Latitude": 1.34044945876465,
-		"Longitude": 103.85000305578686
+		"Latitude": 1.3404926,
+		"Longitude": 103.8497682
 	},
 	{
 		"BusStopCode": "52451",
@@ -19666,8 +19673,8 @@
 		"BusStopCode": "53091",
 		"RoadName": "Upp Thomson Rd",
 		"Description": "Bef Ang Mo Kio Ave 1",
-		"Latitude": 1.36482025993725,
-		"Longitude": 103.8279237884758
+		"Latitude": 1.3647211,
+		"Longitude": 103.827919
 	},
 	{
 		"BusStopCode": "53099",
@@ -23964,8 +23971,8 @@
 		"BusStopCode": "62019",
 		"RoadName": "Upp Paya Lebar Rd",
 		"Description": "Aft Rochdale Rd",
-		"Latitude": 1.34215709944082,
-		"Longitude": 103.88405276089232
+		"Latitude": 1.3423745,
+		"Longitude": 103.8837825
 	},
 	{
 		"BusStopCode": "62021",
@@ -24034,8 +24041,8 @@
 		"BusStopCode": "62069",
 		"RoadName": "Bartley Rd",
 		"Description": "Bef Upp Paya Lebar Rd",
-		"Latitude": 1.341899,
-		"Longitude": 103.881654
+		"Latitude": 1.3420675,
+		"Longitude": 103.881565
 	},
 	{
 		"BusStopCode": "62071",
@@ -24055,8 +24062,8 @@
 		"BusStopCode": "62081",
 		"RoadName": "Bartley Rd",
 		"Description": "Opp Bartley Chr Ch",
-		"Latitude": 1.34384211984571,
-		"Longitude": 103.87773872280378
+		"Latitude": 1.3437705,
+		"Longitude": 103.8778975
 	},
 	{
 		"BusStopCode": "62089",
@@ -27947,8 +27954,8 @@
 		"BusStopCode": "67569",
 		"RoadName": "Sengkang West Way",
 		"Description": "Bet Blks 430D/433A",
-		"Latitude": 1.39504999232889,
-		"Longitude": 103.87700000087196
+		"Latitude": 1.3952835,
+		"Longitude": 103.87772
 	},
 	{
 		"BusStopCode": "67571",
@@ -28605,8 +28612,8 @@
 		"BusStopCode": "70069",
 		"RoadName": "Upp Aljunied Rd",
 		"Description": "Aft Bidadari Pk Dr",
-		"Latitude": 1.337778056,
-		"Longitude": 103.8736111
+		"Latitude": 1.3377465,
+		"Longitude": 103.873757
 	},
 	{
 		"BusStopCode": "70071",
@@ -30901,8 +30908,8 @@
 		"BusStopCode": "76481",
 		"RoadName": "Tampines Lane",
 		"Description": "Blk 136",
-		"Latitude": 1.3448265,
-		"Longitude": 103.945919
+		"Latitude": 1.3447498,
+		"Longitude": 103.945837
 	},
 	{
 		"BusStopCode": "76511",
@@ -35465,8 +35472,8 @@
 		"BusStopCode": "96239",
 		"RoadName": "Xilin Ave",
 		"Description": "CEVA Freight",
-		"Latitude": 1.33007025409204,
-		"Longitude": 103.96193922509366
+		"Latitude": 1.330074,
+		"Longitude": 103.961953
 	},
 	{
 		"BusStopCode": "96241",
@@ -35479,8 +35486,8 @@
 		"BusStopCode": "96249",
 		"RoadName": "Xilin Ave",
 		"Description": "Builders Ctr",
-		"Latitude": 1.32796,
-		"Longitude": 103.966828
+		"Latitude": 1.32832448,
+		"Longitude": 103.96631
 	},
 	{
 		"BusStopCode": "96251",
@@ -35514,8 +35521,8 @@
 		"BusStopCode": "96271",
 		"RoadName": "Xilin Ave",
 		"Description": "Opp Global Logistics Ctr",
-		"Latitude": 1.32913596796858,
-		"Longitude": 103.96366258799002
+		"Latitude": 1.329199,
+		"Longitude": 103.963504
 	},
 	{
 		"BusStopCode": "96281",
