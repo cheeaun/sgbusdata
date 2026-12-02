@@ -57,7 +57,10 @@ if (stopsDiff.length) {
   const replacedDiff = stopsDiff.filter((d) => d.op === 'replace');
   if (replacedDiff.length) {
     const nameChangedDiff = replacedDiff.filter((d) => d.path[1] === 2);
-    const locationChangedDiff = replacedDiff.filter((d) => d.path[1] !== 2);
+    const locationChangedDiff = replacedDiff.filter(
+      (d) => d.path[1] === 0 || d.path[1] === 1,
+    );
+    const roadChangedDiff = replacedDiff.filter((d) => d.path[1] === 3);
 
     if (nameChangedDiff.length) {
       nlog(`### Stop names changed: ${nameChangedDiff.length}\n`);
@@ -88,6 +91,16 @@ if (stopsDiff.length) {
         const oldCoord = [oldStops[path[0]][0], oldStops[path[0]][1]];
         const newCoord = [newStops[path[0]][0], newStops[path[0]][1]];
         log(`- \`${number}\` ${oldCoord.join(',')} ⮕ ${newCoord.join(',')}`);
+      });
+    }
+
+    if (roadChangedDiff.length) {
+      nlog(`### Stop roads changed: ${roadChangedDiff.length}\n`);
+      roadChangedDiff.forEach((d) => {
+        const { path, value } = d;
+        const number = path[0];
+        const oldValue = oldStops[path[0]][path[1]];
+        log(`- \`${number}\` ${oldValue} ⮕ ${value}`);
       });
     }
   }
