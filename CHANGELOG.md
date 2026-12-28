@@ -1,3 +1,60 @@
+# 28 December 2026
+
+## Stops count change: 5210 ⮕ 5212
+
+### Stops added: 2
+
+- `65901` Blk 229A
+- `65909` Blk 231B
+
+### Stop names changed: 9
+
+- `94051` Opp Temasek Sec Sch ⮕ Bedok Sth Stn Exit 5
+- `94059` Temasek Sec Sch ⮕ Bedok Sth Stn Exit 4
+- `94061` Kew Green Condo ⮕ Bedok Sth Stn Exit 1
+- `94069` Opp Kew Green Condo ⮕ Opp Bedok Sth Stn Exit 1
+- `94071` Opp Bedok Camp 2 ⮕ Sungei Bedok Stn Exit 2
+- `94079` Bedok Camp 2 ⮕ Sungei Bedok Stn Exit 1
+- `96239` CEVA Freight ⮕ Bef Xilin Stn Exit 2
+- `96249` Builders Ctr ⮕ Xilin Stn Exit 3
+- `96271` Opp Global Logistics Ctr ⮕ Xilin Stn Exit 1
+
+### Stop locations changed: 8
+
+- `11481` 103.80601,1.29812 ⮕ 103.8059,1.29816
+- `17171` 103.76486,1.31533 ⮕ 103.76503,1.31502
+- `27231` 103.67922,1.34208 ⮕ 103.67918,1.34228
+- `58181` 103.82626,1.45964 ⮕ 103.8263,1.45965
+- `58189` 103.82601,1.45915 ⮕ 103.82601,1.45914
+- `62081` 103.8779,1.34377 ⮕ 103.87813,1.34352
+- `67471` 103.88018,1.39219 ⮕ 103.88005,1.39222
+- `06131` 103.83223,1.29152 ⮕ 103.83207,1.29172
+
+## Services count change: 605 ⮕ 604
+
+### Services removed: 1
+
+- `382` Punggol Int
+
+### Bus Stop Changes To Routes: 5
+
+- `104` Punggol Coast Int ⇄ Woodleigh Int: +2
+- `673` Aft Punggol Pt Stn / Bef Punggol Pt Stn ⇄ Suntec Twr Two / Suntec Twr Three: +2
+- `382A` Punggol Int → Blk 226A: +1, -1
+- `382G` Punggol Int ⟲ Blk 226A: +1
+- `382W` Punggol Int ⟲ Blk 259 CP: +1
+
+## Routes changed: 4
+
+- `80` Sengkang Int ⇄ HarbourFront Int
+- `86` Sengkang Int ⇄ Ang Mo Kio Int
+- `248M` Tuas Ter ⟲ Opp REC S'pore
+- `35A` Bedok Int → Tanah Merah Ferry Ter
+
+## First/last timings changed
+
+Affected services: `382`, `2`, `83`, `104`, `173`, `354`, `673`, `853`, `855`, `873`, `874`, `873M`, `382A`, `382G`, `382W`
+
 # 1 December 2026
 
 ## Stops count change: 5209 ⮕ 5210

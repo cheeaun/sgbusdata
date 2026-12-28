@@ -469,7 +469,8 @@
 		"description": "Sumang Walk to Fullerton Road",
 		"type": "PREMIUM",
 		"kmlFile": [
-			"550-1.kml"
+			"550-1.kml",
+			"550-2.kml"
 		],
 		"routeFile": [
 			"550.xml"
@@ -3945,17 +3946,6 @@
 		],
 		"routeFile": [
 			"381.xml"
-		]
-	},
-	{
-		"number": 382,
-		"type": "TRUNK",
-		"kmlFile": [
-			"382-1.kml",
-			"382-2.kml"
-		],
-		"routeFile": [
-			"382.xml"
 		]
 	},
 	{

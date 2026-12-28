@@ -1989,15 +1989,6 @@
 		}
 	},
 	{
-		"name": "-P826",
-		"wab": "true",
-		"details": "Natl Stadium",
-		"coordinates": {
-			"lat": 1.30674381370885,
-			"long": 103.875264139574
-		}
-	},
-	{
 		"name": "-P836",
 		"wab": "true",
 		"details": "The Tanamera Condo",
@@ -5499,6 +5490,15 @@
 		}
 	},
 	{
+		"name": "-Z904",
+		"wab": "true",
+		"details": "Bef Jln Kayu",
+		"coordinates": {
+			"lat": 1.3913169267408,
+			"long": 103.8701030697383
+		}
+	},
+	{
 		"name": "01012",
 		"wab": "true",
 		"details": "Hotel Grand Pacific",
@@ -6952,8 +6952,8 @@
 		"wab": "true",
 		"details": "Aft Blk 87",
 		"coordinates": {
-			"lat": 1.29152472200833,
-			"long": 103.83222750001508
+			"lat": 1.291722,
+			"long": 103.832065
 		}
 	},
 	{
@@ -9184,8 +9184,8 @@
 		"wab": "true",
 		"details": "Queenstown Lib",
 		"coordinates": {
-			"lat": 1.29811518922625,
-			"long": 103.8060054035445
+			"lat": 1.298159,
+			"long": 103.805899
 		}
 	},
 	{
@@ -11659,8 +11659,8 @@
 		"wab": "true",
 		"details": "Clementi Stn Exit A/Mall",
 		"coordinates": {
-			"lat": 1.315334,
-			"long": 103.764861
+			"lat": 1.315024,
+			"long": 103.765031
 		}
 	},
 	{
@@ -18454,8 +18454,8 @@
 		"wab": "true",
 		"details": "Wee Kim Wee Sch of C&I",
 		"coordinates": {
-			"lat": 1.34207972361937,
-			"long": 103.67922271593845
+			"lat": 1.3422795,
+			"long": 103.679184
 		}
 	},
 	{
@@ -33718,8 +33718,8 @@
 		"wab": "true",
 		"details": "Police Drv Circuit",
 		"coordinates": {
-			"lat": 1.45964275024639,
-			"long": 103.82625715308492
+			"lat": 1.459646,
+			"long": 103.826303
 		}
 	},
 	{
@@ -33727,8 +33727,8 @@
 		"wab": "true",
 		"details": "Opp Police Drv Circuit",
 		"coordinates": {
-			"lat": 1.45915444426655,
-			"long": 103.82601182603965
+			"lat": 1.459139,
+			"long": 103.826011
 		}
 	},
 	{
@@ -36436,8 +36436,8 @@
 		"wab": "true",
 		"details": "Opp Bartley Chr Ch",
 		"coordinates": {
-			"lat": 1.3437705,
-			"long": 103.8778975
+			"lat": 1.343520351,
+			"long": 103.8781303
 		}
 	},
 	{
@@ -39528,6 +39528,24 @@
 		}
 	},
 	{
+		"name": "65901",
+		"wab": "true",
+		"details": "Blk 229A",
+		"coordinates": {
+			"lat": 1.40262,
+			"long": 103.8919
+		}
+	},
+	{
+		"name": "65909",
+		"wab": "true",
+		"details": "Blk 231B",
+		"coordinates": {
+			"lat": 1.402581,
+			"long": 103.8915
+		}
+	},
+	{
 		"name": "66009",
 		"wab": "true",
 		"details": "Serangoon Int",
@@ -41269,8 +41287,8 @@
 		"wab": "true",
 		"details": "Layar Stn Exit B",
 		"coordinates": {
-			"lat": 1.39218567915754,
-			"long": 103.88018144124133
+			"lat": 1.392223,
+			"long": 103.88005
 		}
 	},
 	{
@@ -50339,7 +50357,7 @@
 	{
 		"name": "94051",
 		"wab": "true",
-		"details": "Opp Temasek Sec Sch",
+		"details": "Bedok Sth Stn Exit 5",
 		"coordinates": {
 			"lat": 1.31710244970995,
 			"long": 103.94737959133388
@@ -50348,7 +50366,7 @@
 	{
 		"name": "94059",
 		"wab": "true",
-		"details": "Temasek Sec Sch",
+		"details": "Bedok Sth Stn Exit 4",
 		"coordinates": {
 			"lat": 1.31707137658578,
 			"long": 103.94798092494041
@@ -50357,7 +50375,7 @@
 	{
 		"name": "94061",
 		"wab": "true",
-		"details": "Kew Green Condo",
+		"details": "Bedok Sth Stn Exit 1",
 		"coordinates": {
 			"lat": 1.318036,
 			"long": 103.950595
@@ -50366,7 +50384,7 @@
 	{
 		"name": "94069",
 		"wab": "true",
-		"details": "Opp Kew Green Condo",
+		"details": "Opp Bedok Sth Stn Exit 1",
 		"coordinates": {
 			"lat": 1.317869,
 			"long": 103.950869
@@ -50375,7 +50393,7 @@
 	{
 		"name": "94071",
 		"wab": "true",
-		"details": "Opp Bedok Camp 2",
+		"details": "Sungei Bedok Stn Exit 2",
 		"coordinates": {
 			"lat": 1.319835,
 			"long": 103.955091
@@ -50384,7 +50402,7 @@
 	{
 		"name": "94079",
 		"wab": "true",
-		"details": "Bedok Camp 2",
+		"details": "Sungei Bedok Stn Exit 1",
 		"coordinates": {
 			"lat": 1.319473,
 			"long": 103.955231
@@ -51104,7 +51122,7 @@
 	{
 		"name": "96239",
 		"wab": "true",
-		"details": "CEVA Freight",
+		"details": "Bef Xilin Stn Exit 2",
 		"coordinates": {
 			"lat": 1.330074,
 			"long": 103.961953
@@ -51122,7 +51140,7 @@
 	{
 		"name": "96249",
 		"wab": "true",
-		"details": "Builders Ctr",
+		"details": "Xilin Stn Exit 3",
 		"coordinates": {
 			"lat": 1.32832448,
 			"long": 103.96631
@@ -51167,7 +51185,7 @@
 	{
 		"name": "96271",
 		"wab": "true",
-		"details": "Opp Global Logistics Ctr",
+		"details": "Xilin Stn Exit 1",
 		"coordinates": {
 			"lat": 1.329199,
 			"long": 103.963504
