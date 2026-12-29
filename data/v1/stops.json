@@ -1062,8 +1062,8 @@
 		"Margaret Dr"
 	],
 	"11481": [
-		103.80601,
-		1.29812,
+		103.8059,
+		1.29816,
 		"Queenstown Lib",
 		"Margaret Dr"
 	],
@@ -2712,8 +2712,8 @@
 		"C'wealth Ave West"
 	],
 	"17171": [
-		103.76486,
-		1.31533,
+		103.76503,
+		1.31502,
 		"Clementi Stn Exit A/Mall",
 		"C'wealth Ave West"
 	],
@@ -7242,8 +7242,8 @@
 		"Nanyang Dr"
 	],
 	"27231": [
-		103.67922,
-		1.34208,
+		103.67918,
+		1.34228,
 		"Wee Kim Wee Sch of C&I",
 		"Nanyang Dr"
 	],
@@ -17418,14 +17418,14 @@
 		"Admiralty Rd West"
 	],
 	"58181": [
-		103.82626,
-		1.45964,
+		103.8263,
+		1.45965,
 		"Police Drv Circuit",
 		"Admiralty Rd West"
 	],
 	"58189": [
 		103.82601,
-		1.45915,
+		1.45914,
 		"Opp Police Drv Circuit",
 		"Admiralty Rd West"
 	],
@@ -19230,8 +19230,8 @@
 		"Bartley Rd"
 	],
 	"62081": [
-		103.8779,
-		1.34377,
+		103.87813,
+		1.34352,
 		"Opp Bartley Chr Ch",
 		"Bartley Rd"
 	],
@@ -21293,6 +21293,18 @@
 		"Anchor Green Pr Sch",
 		"Anchorvale Rd"
 	],
+	"65901": [
+		103.8919,
+		1.40262,
+		"Blk 229A",
+		"Sumang Lane"
+	],
+	"65909": [
+		103.8915,
+		1.40258,
+		"Blk 231B",
+		"Sumang Lane"
+	],
 	"66009": [
 		103.87169,
 		1.35047,
@@ -22452,8 +22464,8 @@
 		"Sengkang East Rd"
 	],
 	"67471": [
-		103.88018,
-		1.39219,
+		103.88005,
+		1.39222,
 		"Layar Stn Exit B",
 		"Sengkang West Ave"
 	],
@@ -28502,37 +28514,37 @@
 	"94051": [
 		103.94738,
 		1.3171,
-		"Opp Temasek Sec Sch",
+		"Bedok Sth Stn Exit 5",
 		"Upp East Coast Rd"
 	],
 	"94059": [
 		103.94798,
 		1.31707,
-		"Temasek Sec Sch",
+		"Bedok Sth Stn Exit 4",
 		"Upp East Coast Rd"
 	],
 	"94061": [
 		103.9506,
 		1.31804,
-		"Kew Green Condo",
+		"Bedok Sth Stn Exit 1",
 		"Upp East Coast Rd"
 	],
 	"94069": [
 		103.95087,
 		1.31787,
-		"Opp Kew Green Condo",
+		"Opp Bedok Sth Stn Exit 1",
 		"Upp East Coast Rd"
 	],
 	"94071": [
 		103.95509,
 		1.31984,
-		"Opp Bedok Camp 2",
+		"Sungei Bedok Stn Exit 2",
 		"Upp East Coast Rd"
 	],
 	"94079": [
 		103.95523,
 		1.31947,
-		"Bedok Camp 2",
+		"Sungei Bedok Stn Exit 1",
 		"Upp East Coast Rd"
 	],
 	"94089": [
@@ -29012,7 +29024,7 @@
 	"96239": [
 		103.96195,
 		1.33007,
-		"CEVA Freight",
+		"Bef Xilin Stn Exit 2",
 		"Xilin Ave"
 	],
 	"96241": [
@@ -29024,7 +29036,7 @@
 	"96249": [
 		103.96631,
 		1.32832,
-		"Builders Ctr",
+		"Xilin Stn Exit 3",
 		"Xilin Ave"
 	],
 	"96251": [
@@ -29054,7 +29066,7 @@
 	"96271": [
 		103.9635,
 		1.3292,
-		"Opp Global Logistics Ctr",
+		"Xilin Stn Exit 1",
 		"Xilin Ave"
 	],
 	"96281": [
@@ -30834,8 +30846,8 @@
 		"Kim Seng Rd"
 	],
 	"06131": [
-		103.83223,
-		1.29152,
+		103.83207,
+		1.29172,
 		"Aft Blk 87",
 		"Zion Rd"
 	],

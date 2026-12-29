@@ -4362,8 +4362,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.8060054035445,
-					1.29811518922625
+					103.805899,
+					1.298159
 				]
 			}
 		},
@@ -10767,8 +10767,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.764861,
-					1.315334
+					103.765031,
+					1.315024
 				]
 			}
 		},
@@ -26339,8 +26339,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.67922271593845,
-					1.34207972361937
+					103.679184,
+					1.3422795
 				]
 			}
 		},
@@ -65019,8 +65019,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.82625715308492,
-					1.45964275024639
+					103.826303,
+					1.459646
 				]
 			}
 		},
@@ -65038,8 +65038,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.82601182603965,
-					1.45915444426655
+					103.826011,
+					1.459139
 				]
 			}
 		},
@@ -72154,8 +72154,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.8778975,
-					1.3437705
+					103.8781303,
+					1.343520351
 				]
 			}
 		},
@@ -77429,7 +77429,6 @@
 					"136",
 					"3",
 					"381",
-					"382",
 					"382A",
 					"382G",
 					"382W",
@@ -78830,7 +78829,6 @@
 					"117M",
 					"119",
 					"381",
-					"382",
 					"382A",
 					"382G",
 					"666"
@@ -78856,7 +78854,6 @@
 					"117M",
 					"119",
 					"381",
-					"382",
 					"382W",
 					"666"
 				]
@@ -78881,7 +78878,6 @@
 					"117M",
 					"119",
 					"381",
-					"382",
 					"382A",
 					"382G",
 					"666"
@@ -78907,7 +78903,6 @@
 					"117M",
 					"119",
 					"381",
-					"382",
 					"382W",
 					"666"
 				]
@@ -78930,7 +78925,6 @@
 				"services": [
 					"117",
 					"117M",
-					"382",
 					"382G",
 					"50"
 				]
@@ -78953,7 +78947,6 @@
 				"services": [
 					"117",
 					"117M",
-					"382",
 					"382W",
 					"50"
 				]
@@ -79274,7 +79267,6 @@
 				"road": "Sumang Walk",
 				"services": [
 					"34",
-					"382",
 					"382G",
 					"673"
 				]
@@ -79297,7 +79289,6 @@
 				"services": [
 					"34",
 					"34A",
-					"382",
 					"382W",
 					"673"
 				]
@@ -79319,7 +79310,6 @@
 				"road": "Sumang Walk",
 				"services": [
 					"34",
-					"382",
 					"382G",
 					"673"
 				]
@@ -79342,7 +79332,6 @@
 				"services": [
 					"34",
 					"34A",
-					"382",
 					"382W",
 					"673"
 				]
@@ -79363,7 +79352,6 @@
 				"name": "Blk 312 CP",
 				"road": "Sumang Link",
 				"services": [
-					"382",
 					"382G",
 					"84W"
 				]
@@ -79384,7 +79372,6 @@
 				"name": "Blk 310B",
 				"road": "Sumang Link",
 				"services": [
-					"382",
 					"382W",
 					"84G"
 				]
@@ -79407,7 +79394,6 @@
 				"services": [
 					"117",
 					"117M",
-					"382",
 					"382G",
 					"84W"
 				]
@@ -79430,7 +79416,6 @@
 				"services": [
 					"117",
 					"117M",
-					"382",
 					"382W",
 					"84G"
 				]
@@ -79452,7 +79437,6 @@
 				"road": "Sumang Walk",
 				"services": [
 					"104",
-					"382",
 					"382G",
 					"673"
 				]
@@ -79474,7 +79458,6 @@
 				"road": "Sumang Walk",
 				"services": [
 					"104",
-					"382",
 					"382W",
 					"673"
 				]
@@ -79544,7 +79527,6 @@
 				"road": "Sumang Lane",
 				"services": [
 					"104",
-					"382",
 					"382A",
 					"382G",
 					"673"
@@ -79567,7 +79549,6 @@
 				"road": "Sumang Lane",
 				"services": [
 					"104",
-					"382",
 					"382W",
 					"673"
 				]
@@ -79589,7 +79570,6 @@
 				"road": "Sumang Crescent",
 				"services": [
 					"104",
-					"382",
 					"382A",
 					"382G",
 					"673"
@@ -79612,7 +79592,6 @@
 				"road": "Sumang Crescent",
 				"services": [
 					"104",
-					"382",
 					"382W",
 					"673"
 				]
@@ -79634,7 +79613,6 @@
 				"road": "Punggol Field",
 				"services": [
 					"104",
-					"382",
 					"382A",
 					"382G",
 					"673"
@@ -79657,7 +79635,6 @@
 				"road": "Punggol Field",
 				"services": [
 					"104",
-					"382",
 					"382W",
 					"673"
 				]
@@ -79721,8 +79698,6 @@
 				"road": "Punggol Field",
 				"services": [
 					"104",
-					"382",
-					"382A",
 					"382G",
 					"673"
 				]
@@ -79744,7 +79719,6 @@
 				"road": "Punggol Field",
 				"services": [
 					"104",
-					"382",
 					"382W",
 					"673"
 				]
@@ -80460,6 +80434,49 @@
 				"coordinates": [
 					103.886047,
 					1.390669
+				]
+			}
+		},
+		{
+			"type": "Feature",
+			"id": "65901",
+			"properties": {
+				"number": "65901",
+				"name": "Blk 229A",
+				"road": "Sumang Lane",
+				"services": [
+					"104",
+					"382A",
+					"382G",
+					"673"
+				]
+			},
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					103.8919,
+					1.40262
+				]
+			}
+		},
+		{
+			"type": "Feature",
+			"id": "65909",
+			"properties": {
+				"number": "65909",
+				"name": "Blk 231B",
+				"road": "Sumang Lane",
+				"services": [
+					"104",
+					"382W",
+					"673"
+				]
+			},
+			"geometry": {
+				"type": "Point",
+				"coordinates": [
+					103.8915,
+					1.402581
 				]
 			}
 		},
@@ -84933,8 +84950,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.88018144124133,
-					1.39218567915754
+					103.88005,
+					1.392223
 				]
 			}
 		},
@@ -108680,7 +108697,7 @@
 			"id": "94051",
 			"properties": {
 				"number": "94051",
-				"name": "Opp Temasek Sec Sch",
+				"name": "Bedok Sth Stn Exit 5",
 				"road": "Upp East Coast Rd",
 				"services": [
 					"10",
@@ -108709,7 +108726,7 @@
 			"id": "94059",
 			"properties": {
 				"number": "94059",
-				"name": "Temasek Sec Sch",
+				"name": "Bedok Sth Stn Exit 4",
 				"road": "Upp East Coast Rd",
 				"services": [
 					"10",
@@ -108738,7 +108755,7 @@
 			"id": "94061",
 			"properties": {
 				"number": "94061",
-				"name": "Kew Green Condo",
+				"name": "Bedok Sth Stn Exit 1",
 				"road": "Upp East Coast Rd",
 				"services": [
 					"10",
@@ -108759,7 +108776,7 @@
 			"id": "94069",
 			"properties": {
 				"number": "94069",
-				"name": "Opp Kew Green Condo",
+				"name": "Opp Bedok Sth Stn Exit 1",
 				"road": "Upp East Coast Rd",
 				"services": [
 					"10",
@@ -108788,7 +108805,7 @@
 			"id": "94071",
 			"properties": {
 				"number": "94071",
-				"name": "Opp Bedok Camp 2",
+				"name": "Sungei Bedok Stn Exit 2",
 				"road": "Upp East Coast Rd",
 				"services": [
 					"10",
@@ -108810,7 +108827,7 @@
 			"id": "94079",
 			"properties": {
 				"number": "94079",
-				"name": "Bedok Camp 2",
+				"name": "Sungei Bedok Stn Exit 1",
 				"road": "Upp East Coast Rd",
 				"services": [
 					"10",
@@ -110609,7 +110626,7 @@
 			"id": "96239",
 			"properties": {
 				"number": "96239",
-				"name": "CEVA Freight",
+				"name": "Bef Xilin Stn Exit 2",
 				"road": "Xilin Ave",
 				"services": [
 					"35",
@@ -110650,7 +110667,7 @@
 			"id": "96249",
 			"properties": {
 				"number": "96249",
-				"name": "Builders Ctr",
+				"name": "Xilin Stn Exit 3",
 				"road": "Xilin Ave",
 				"services": [
 					"35",
@@ -110758,7 +110775,7 @@
 			"id": "96271",
 			"properties": {
 				"number": "96271",
-				"name": "Opp Global Logistics Ctr",
+				"name": "Xilin Stn Exit 1",
 				"road": "Xilin Ave",
 				"services": [
 					"35",
@@ -118113,8 +118130,8 @@
 			"geometry": {
 				"type": "Point",
 				"coordinates": [
-					103.83222750001508,
-					1.29152472200833
+					103.832065,
+					1.291722
 				]
 			}
 		},
